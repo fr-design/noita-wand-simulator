@@ -1,1 +1,1 @@
-/// <reference types="react-scripts" />
+/// </// <rNODE_OPTIONS=--openssl-legacy-provider/>" />
